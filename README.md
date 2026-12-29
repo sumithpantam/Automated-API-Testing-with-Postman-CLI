@@ -2,7 +2,7 @@
 
 Automated API testing suite powered by **Postman CLI** and **GitHub Actions** to validate API endpoints, status codes, and response payloads continuously.
 
-![Automated API Tests](https://github.com)
+[![Automated API tests using Postman CLI](https://github.com/sumithpantam/MY-API-Project/actions/workflows/postman.yml/badge.svg)](https://github.com/sumithpantam/MY-API-Project/actions/workflows/postman.yml)
 
 ## 📋 Overview
 This repository houses Postman collections, environment configurations, and CI/CD workflows designed to automate API regression and integration testing on every push or pull request.
