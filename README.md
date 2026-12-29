@@ -1,4 +1,4 @@
-# MY-API-Project
+# Automated API Testing with Postman CLI
 
 Automated API testing suite powered by **Postman CLI** and **GitHub Actions** to validate API endpoints, status codes, and response payloads continuously.
 
